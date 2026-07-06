@@ -1,0 +1,11 @@
+{
+  "appTitle": "Wildora",
+  "welcomeMessage": "Welcome to Wildora",
+  "login": "Login",
+  "register": "Register",
+  "scan": "Scan",
+  "explore": "Explore",
+  "animalDex": "AnimalDex",
+  "profile": "Profile",
+  "settings": "Settings"
+}
